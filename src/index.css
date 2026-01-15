@@ -1,0 +1,8 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  background-color: #fffaf0; /* Цайвар шаргалдуу */
+  font-family: Arial, sans-serif; /* Одоогоор Arial, монгол фонт нэмэх боломжтой */
+}
